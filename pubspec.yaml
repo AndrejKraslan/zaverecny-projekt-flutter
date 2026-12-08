@@ -1,0 +1,28 @@
+name: poi_app
+description: "Odporúčanie zaujímavých miest podľa aktuálnej polohy – prototyp k diplomovej práci."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  material_ui: ^1.11.1
+  provider: ^6.1.5+1
+  supabase_flutter: ^2.18.3
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+  geolocator: ^14.1.2
+  http: ^1.6.0
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

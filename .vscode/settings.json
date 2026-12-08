@@ -1,0 +1,5 @@
+{
+  "deno.enablePaths": ["./supabase/functions"],
+  "dart.flutterSdkPath": "C:/Users/andre/Develop/flutter",
+  "dart.addSdkToTerminalPath": true
+}
